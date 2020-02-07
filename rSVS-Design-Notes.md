@@ -4,5 +4,20 @@ Design Ideas for rSVS
 * should SVS be opened by python or R?
 * support the BMP conversion to web page?
 
-Issues
+### Interface
+
+SVS( Data, Output=SVS, Row=TRUE, Randomness=0.5, ... )
+
+* Date: data frame with:
+* Output: SVS|html|csv|BMP|PNG
+* Coordinate Generation:
+    * Clumped: TRUE | FALSE
+    * Random: TRUE | FALSE
+    * Row: TRUE | FALSE
+    * Uniform: TRUE | FALSE
+    * RandomnessFactor: 0=perfect rows, 0.4-0.8=plantation, >.8=clumps.
+    * ClumpinessFactor: default 0.75
+    * ClumpRatio: (0.01-0.15)*TPA
+
+## Issues
 * SVS crashing on some .svs files.  Is this an issue with wrong in file to pallet and treeform file?
