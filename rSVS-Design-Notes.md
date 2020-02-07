@@ -19,5 +19,9 @@ SVS( Data, Output=SVS, Row=TRUE, Randomness=0.5, ... )
     * ClumpinessFactor: default 0.75
     * ClumpRatio: (0.01-0.15)*TPA
 
+Data Format:
+
+Stand, Year, Species, TreeNo, X, Y, DBH, Height, CrownRatio, CrownRadius, TPA, Live, Status, svsStatus, Condition, Bearing, BrokenHeight, BrokenOffset, DMR, LeanAngle, RootWad
+
 ## Issues
 * SVS crashing on some .svs files.  Is this an issue with wrong in file to pallet and treeform file?
