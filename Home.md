@@ -1,1 +1,12 @@
 Welcome to the rSVS wiki!
+
+The rSVS package will create stand level visualizations using the Stand Visualization System (SVS) Windows software.  This package includes the executable files necessary to run SVS out of the package along with a distribution of Python which does much of the data processing and visualization file setup.
+
+SVS( Data, ... )
+
+The SVS() function can create stand visualizations from a data frame that includes the minimum of Species, DBH, and TPA. The following assumptions are made on missing data to create visualizations:
+
+* If Height is missing it is imputed using Ht = ??
+* If Crown Ratio is missing it is imputed using CrownRatio =
+* If Crown Width is missing it is imputed using CrownWith = 
+* Default Species codes are FIA #, but an internal variable can be used to set default species codes to NRCS or Canada
