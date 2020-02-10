@@ -23,5 +23,9 @@ Data Format:
 
 Stand, Year, Species, TreeNo, X, Y, DBH, Height, CrownRatio, CrownRadius, TPA, Live, Status, svsStatus, Condition, Bearing, BrokenHeight, BrokenOffset, DMR, LeanAngle, RootWad
 
+## Design Ideas
+* Use reticulate package if available.  This allows for passing of data via memory.  Otherwise pass via .csv file
+
 ## Issues
 * SVS crashing on some .svs files.  Is this an issue with wrong in file to pallet and treeform file?
+
