@@ -4,6 +4,8 @@ The rSVS package will create stand level visualizations using the Stand Visualiz
 
 SVS( Data, ... )
 
+[[images/SVS-Douglas-fir.png]]
+
 The SVS() function can create stand visualizations from a data frame that includes the minimum of Species, DBH, and TPA. The following assumptions are made on missing data to create visualizations:
 
 * If Height is missing it is imputed using Ht = ??
