@@ -1,0 +1,2 @@
+
+* If SVS window does not appear, Shift Right Click on the task bar and select Move.  Then use arrow keys to try and find the window and bring it back on screen.  The winsvs.ini file keeps window location after each program exit and may cause the window to open "off screen".
