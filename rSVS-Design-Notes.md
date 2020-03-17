@@ -2,6 +2,8 @@ Design Ideas for rSVS
 
 * R package that will run Python code to do file formatting
 * should SVS be opened by python or R?
+  * Opened by R for package demo files
+  * Opened by Python if processing/formatting is required
 * support the BMP conversion to web page?
 
 ### Interface
@@ -27,5 +29,5 @@ Stand, Year, Species, TreeNo, X, Y, DBH, Height, CrownRatio, CrownRadius, TPA, L
 * Use reticulate package if available.  This allows for passing of data via memory.  Otherwise pass via .csv file
 
 ## Issues
-* SVS crashing on some .svs files.  Is this an issue with wrong in file to pallet and treeform file?
+* SVS was crashing on some .svs files.  This was an issue with wrong path to pallet and treeform files.
 
