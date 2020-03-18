@@ -18,25 +18,58 @@ SVS( SV )
 
 ### The following example files are also included
 
-* BottomlandHardwood
+#### BottomlandHardwood
 
-* Douglas-fir
+```R
+SVS_Example( 'BottomlandHardwood' )
+```
+[[images/SVS-BottomlandHardwood-small.png]]
+
+#### Douglas-fir
 
 ```R
 SVS_Example( 'Douglas-fir' )
 ```
 [[images/SVS-Douglas-fir-small.png]]
 
-* LodgepolePine
+#### LodgepolePine
+```R
+SVS_Example( 'LodgepolePine' )
+```
+[[images/SVS-LodgepolePine-small.png]]
 
-* MixedConifer
+#### MixedConifer
+```R
+SVS_Example( 'MixedConifer' )
+```
+[[images/SVS-MixedConifer-small.png]]
 
-* MontaneOak-Hickory
+#### MontaneOak-Hickory
+```R
+SVS_Example( 'MontaneOak-Hickory' )
+```
+[[images/SVS-MontaneOak-Hickory-small.png]]
 
-* SilverFir-Hemlock
+#### SilverFir-Hemlock
+```R
+SVS_Example( 'SilverFir-Hemlock' )
+```
+[[images/SVS-SilverFir-Hemlock-small.png]]
 
-* Redwood
+#### Redwood
+```R
+SVS_Example( 'Redwood' )
+```
+[[images/SVS-Redwood-small.png]]
 
-* SouthernPine
+#### SouthernPine
+```R
+SVS_Example( 'SouthernPine' )
+```
+[[images/SVS-SouthernPine-small.png]]
 
-* Spruce-Fir
+#### Spruce-Fir
+```R
+SVS_Example( 'Spruce-Fir' )
+```
+[[images/SVS-Spruce-Fir-small.png]]
