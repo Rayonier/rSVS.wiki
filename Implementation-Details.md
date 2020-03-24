@@ -1,8 +1,8 @@
 This rSVS package includes the following functions:
-* SVS() - main function for performing visualziations
+* SVS() - main function for performing visualizations
 * SVS_Environment() - check package environment and returns path to components
-* SVS_Example() - show reginal example visulizations
-* SVS_ExampleData() - generate stand data for visulizations
+* SVS_Example() - show regional example visualizations
+* SVS_ExampleData() - generate stand data for visualizations
 * SVS_Species() - list known species
 * svsfiles_clean() - clean out svsfiles folder containing temporary files for visualizations
 * FIA2NRCS() - convert species codes from FIA # to NRCS code
