@@ -32,9 +32,7 @@ head(fbt,n=3)[,c(3,9:11,14:16,18:21)]
 
 LMS object details:
 
-A LMS object is a list with $stand, $measurement, and $treelist slots. The $stand slot must contain $STANDNAME, the $measurement must contain $MEASDATA where year can be extracted from the first 4 character positions. The $treelist slot must contain tree, species, tpa, dbh, height, and cr columns in that order.
-```R
-```
+A LMS object is a list with $stand, $measurement, and $treelist slots. The $stand slot must contain $STANDNAME, the $measurement must contain $MEASDATE where year can be extracted from the first 4 character positions. The $treelist slot must contain tree, species, tpa, dbh, height, and cr columns in that order.
 
 ### StandObject details:
 
