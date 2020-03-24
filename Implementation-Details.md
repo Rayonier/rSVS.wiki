@@ -21,21 +21,13 @@ The SVS() function supports multiple data format types, including:
 
 ### FMD data frame details:
 
-A FMD data frame contains PlotName in column 3, TreeNo, Species, MeasDate, MeasAge in columns 9-12, and Status, Condition, Damage, Screen, DBH, Height, CrownRatio in columns 14-21.
+A FMD data frame contains PlotName in column 3, TreeNo, Species, MeasDate, MeasAge in columns 9-11, and Status, Condition, Damage in columns 14-16, and DBH, Height, CrownRatio in columns 18-21.
 ```R
-head(fbt,n=3)
-  DataSource ProjectKey      PlotKey EstabDate BirthYear PlantingDate StockType StandOrigin
-1     BLACKR         NA BLACKR000007      1953        NA           NA        NA          NA
-2     BLACKR         NA BLACKR000007      1953        NA           NA        NA          NA
-3     BLACKR         NA BLACKR000007      1953        NA           NA        NA          NA
-                TreeKey Species MeasDate MeasAge MeasBHAge Status Condition Damage Screen  DBH
-1 BLACKR000007010000001     202     1953      36        31   Live        NA     NA     NA 8.19
-2 BLACKR000007010000001     202     1954      37        32   Live        NA     NA     NA 8.39
-3 BLACKR000007010000001     202     1955      38        33   Live        NA     NA     NA 8.50
-  Height CrownRatio TPA CrownBaseHt  Region State County  FIPS  TreeComment MeasComment     PlotList
-1     NA         NA   1          NA Pacific    OR   Polk 41053 Orig. Spp=DF          NA BLACKR000007
-2     NA         NA   1          NA Pacific    OR   Polk 41053 Orig. Spp=DF          NA BLACKR000007
-3     NA         NA   1          NA Pacific    OR   Polk 41053 Orig. Spp=DF          NA BLACKR000007
+head(fbt,n=3)[,c(3,9:11,14:16,18:21)]
+       PlotKey               TreeKey Species MeasDate Status Condition Damage  DBH Height CrownRatio TPA
+1 BLACKR000007 BLACKR000007010000001     202     1953   Live        NA     NA 8.19     NA         NA   1
+2 BLACKR000007 BLACKR000007010000001     202     1954   Live        NA     NA 8.39     NA         NA   1
+3 BLACKR000007 BLACKR000007010000001     202     1955   Live        NA     NA 8.50     NA         NA   1
 ```
 
 LMS object details:
