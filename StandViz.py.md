@@ -28,7 +28,7 @@ Locations of trees in the visualizations can be provided by the user or generate
 
 The rSVS package comes with two SVS treeform files (FIA and NRCS) with contain expanded plant class and crown class definitions for visualizing forest health issued.  To help manage and use the appropriate file the following command line options are provided:
 
-* -CF - create FIA.trf from NRCS.trf - only needed if the base NRCS.trf has been modified of the species remap is adjusted
+* -CF - create FIA.trf from rSVS_Species.xlsx (only needed if the rSVS_Species.xlsx file has been modified)
 * -F - Use the FIA.trf for visualizations
 * -N - Use NRCS.trf for visualizations
 * -ta - Audit rSVS_Species.csv file
