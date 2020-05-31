@@ -1,4 +1,4 @@
-[Home](Home) ; [SVS Files](SVS-Files) ; [Create Data][Create-Data)
+[Home](Home) ; [SVS Files](SVS-Files) ; [Create Data](Create-Data)
 
 A number of example files are provided to demonstrate the visualization capabilities of the Stand Visualization Systemd and the rSVS package.
 
