@@ -1,6 +1,14 @@
-A number of example files are provided or you can use an internal treelist generator in the SVS_ExampleData() function to create StandViz or TBL2SVS data frames.
+[Home](Home) ; [SVS Files](SVS-Files) ; 
 
-### SVS_ExampleData() Example
+A number of example files are provided to demonstrate the visualization capabilities of the Stand Visualization Systemd and the rSVS package.
+
+## SVS_Example() files:
+
+See the [SVS Files](SVS-Files) page to see examples and how to display them.
+
+Also included are a number of files containing treelist data in several formats to allow users to load, examine, and modify data and create visualizations.  In addition the package includes a treelist generator in the **SVS_ExampleData()** function.
+
+## SVS_ExampleData() Examples:
 
 List known data format types by using `datatype=NULL`.
 
@@ -16,60 +24,3 @@ SVS( SV )
 ```
 [[images/SVS_ExampleData-Demo-small.png]]
 
-### The following example files are also included
-
-#### BottomlandHardwood
-
-```R
-SVS_Example( 'BottomlandHardwood' )
-```
-[[images/SVS-BottomlandHardwood-small.png]]
-
-#### Douglas-fir
-
-```R
-SVS_Example( 'Douglas-fir' )
-```
-[[images/SVS-Douglas-fir-small.png]]
-
-#### LodgepolePine
-```R
-SVS_Example( 'LodgepolePine' )
-```
-[[images/SVS-LodgepolePine-small.png]]
-
-#### MixedConifer
-```R
-SVS_Example( 'MixedConifer' )
-```
-[[images/SVS-MixedConifer-small.png]]
-
-#### MontaneOak-Hickory
-```R
-SVS_Example( 'MontaneOak-Hickory' )
-```
-[[images/SVS-MontaneOak-Hickory-small.png]]
-
-#### SilverFir-Hemlock
-```R
-SVS_Example( 'SilverFir-Hemlock' )
-```
-[[images/SVS-SilverFir-Hemlock-small.png]]
-
-#### Redwood
-```R
-SVS_Example( 'Redwood' )
-```
-[[images/SVS-Redwood-small.png]]
-
-#### SouthernPine
-```R
-SVS_Example( 'SouthernPine' )
-```
-[[images/SVS-SouthernPine-small.png]]
-
-#### Spruce-Fir
-```R
-SVS_Example( 'Spruce-Fir' )
-```
-[[images/SVS-Spruce-Fir-small.png]]
