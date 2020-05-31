@@ -1,9 +1,14 @@
 * [Home](Home)
 * [Examples](Examples)
-* [Translate Species](Translating-Species)
-* [Mark/Treat](Marking-and-Treatment-Example)
+  * [SVS Files](SVS-Files)
+  * [Create Data](Create-Data)
+* [Using rSVS](Using-rSVS)
+  * Reading Data
+  * [Translate Species](Translating-Species)
+  * Capture Images
+  * [Mark/Treat](Marking-and-Treatment-Example)
 * [Details](Implementation)
   * [Data Formats](Data-Formats)
   * [StandViz.py](StandViz.py)
-* [Design Notes](rSVS-Design-Notes)
+  * [Design Notes](rSVS-Design-Notes)
 * [Tricks](Tricks)
