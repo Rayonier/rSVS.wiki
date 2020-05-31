@@ -8,8 +8,12 @@ See the [SVS Files](SVS-Files) page to see examples and how to display them.
 
 ## Loading .csv files:
 
-Also included are a number of files containing treelist data in several formats to allow users to load, examine, and modify data and create visualizations.  In addition the package includes a treelist generator in the **SVS_ExampleData()** function.
+Also included are a number of files containing treelist data in several formats to allow users to load, examine, and modify data and create visualizations.  
+
+* SouthernPine.csv
+* SouthernPine2.csv
+* SouthernPine3.csv
 
 ## Creating Data with SVS_ExampleData():
 
-See the [Create Data](Create-Data) page for examples of using SVS_ExampleData() to create data to visualize.
+In addition the package includes a treelist generator in the **SVS_ExampleData()** function.  See the [Create Data](Create-Data) page for examples of using SVS_ExampleData() to create data to visualize.
