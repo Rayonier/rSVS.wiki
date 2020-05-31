@@ -1,4 +1,4 @@
-[Home](Home) ; [Data Formats](Data-Formats) ; [StandViz.py](StandViz.py) ; [Design Notes](Design-Notes)
+[Home](Home) ; [Data Formats](Data-Formats) ; [StandViz.py](StandViz.py) ; [Design Notes](https://github.com/Rayonier/rSVS/wiki/rSVS-Design-Notes)
 
 This rSVS package includes the following functions:
 * SVS() - main function for performing visualizations
