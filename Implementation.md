@@ -1,3 +1,5 @@
+[Home](Home) ; [Data Formats](Data-Formats) ; [StandViz.py](StandViz.py) ; [Design Notes](Design-Notes)
+
 This rSVS package includes the following functions:
 * SVS() - main function for performing visualizations
 * SVS_Environment() - check package environment and returns path to components
