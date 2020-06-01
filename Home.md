@@ -8,7 +8,7 @@ SVS( Data, ... )
 
 The SVS() function can create stand visualizations from a data frame that includes the minimum of Species, DBH, and TPA. The following assumptions are made on missing data to create visualizations:
 
-* If Height is missing it is imputed using Ht = DBH * 6
-* If CrownRatio is missing it is imputed using CrownRatio = 0.45 or 0.33 * Height
+* If Height is missing it is imputed using Ht = DBH * DHFactor (default 6)
+* If CrownRatio is missing it is imputed using CrownRatio = CRFactor (default 0.45) * Height
 * If CrownWidth is missing it is imputed using CrownWidth = 
 * Default Species codes are FIA #, but an internal variable can be used to set default species codes to NRCS or Canada
