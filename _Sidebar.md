@@ -9,6 +9,7 @@
   * [Mark/Treat](Marking-and-Treatment-Example)
 * [Details](Implementation)
   * [Data Formats](Data-Formats)
+  * [R functions](R-functions)
   * [StandViz.py](StandViz.py)
   * [Design Notes](rSVS-Design-Notes)
 * [Tricks](Tricks)
