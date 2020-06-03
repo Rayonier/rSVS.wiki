@@ -1,4 +1,4 @@
-[Home](Home) ; [Implementation Details](https://github.com/Rayonier/rSVS/wiki/Implementation-Details)
+[Home](Home) ; [Implementation Details](https://github.com/Rayonier/rSVS/wiki/Implementation-Details) ; [R functions](R-functions) ; [Data Formats](Data-Formats)
 
 ## StandViz.py
 
