@@ -2,7 +2,9 @@
 
 ## Installing and Building the rSVS Package
 
-## Installing binary distribution
+You can use the rSVS package by downloading and installing the package one of two ways.  Both require at a minimum a copy of R that is at least version 3.5.2.  rSVS is currently developed under R 4.0.  RStudio is recommended but not required, but all examples in this Wiki are using the RStudio environment.
+
+## Installing From Binary Distribution
 
 Check the Release link the rSVS repository Code tab for the most recent version.
 
@@ -18,7 +20,9 @@ The easiest way to install the binary distribution is to use the Install button 
 
 Use "Install package(s) from local files" on the Packages menu if you are using RGui.
 
-## Installing from downloaded repository
+## Installing From Downloaded/Cloned Repository
+
+You can either select the Download button on the GitHub repository page or copy the URL and provide that to your local Git client (Git GUI, Git Bash, TortoiseGit, GitHub Desktop, etc.) to clone the repository.  If you use the download button you will need to un-archive the file before doing the build and install.
 
 [[images/rSVS-Download-Repo-small.png]]
 
