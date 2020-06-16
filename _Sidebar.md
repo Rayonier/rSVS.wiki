@@ -7,7 +7,7 @@
   * [Reading Data](Reading-Data)
   * [Translate Species](Translating-Species)
   * Capture Images
-  * [Mark/Treat](Marking-and-Treatment-Example)
+  * [Mark/Treat](Marking-and-Treatment)
 * [Details](Implementation)
   * [Data Formats](Data-Formats)
   * [R functions](R-functions)
