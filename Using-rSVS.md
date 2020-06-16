@@ -1,4 +1,4 @@
-[Home](Home) ;
+[Home](Home) ; [Install](Installing) ; [Examples](Examples) ; Using rSVS: ( [Reading Data](Reading-Data), [Translating Species](Translating-Species), Capture Images, [Mark/Treat](Marking-and-Treatment) ); [Details](Implementation)
 
 ## Using rSVS
 
