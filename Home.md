@@ -1,6 +1,6 @@
 Welcome to the rSVS package wiki!
 
-The rSVS package will create stand level visualizations using the Stand Visualization System (SVS) Windows software.  This package includes the executable files necessary to run SVS out of the package along with a distribution of Python which is used for much of the data processing and visualization file setup.  rSVS supports FIA# and NRCS species codes.
+The rSVS package will create stand level visualizations using the Stand Visualization System (SVS, Robert J. McGaughey, USDA Forest Service, PNW Research Station) Windows software.  This package includes the executable files necessary to run SVS out of the package along with a distribution of Python which is used for much of the data processing and visualization file setup.  rSVS supports FIA# and NRCS species codes.
 
 SVS( Data, ... )
 
