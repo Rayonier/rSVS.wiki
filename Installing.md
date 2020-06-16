@@ -34,6 +34,7 @@ devtools::build(binary=TRUE)
 
 Once installed you can get an overview of the package by looking at the package documentation.
 ```R
+library(rSVS)
 help("rSVS-package")
 ```
 
