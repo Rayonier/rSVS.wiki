@@ -1,4 +1,5 @@
 * [Home](Home)
+* [Install](Installing)
 * [Examples](Examples)
   * [SVS Files](SVS-Files)
   * [Create Data](Create-Data)
