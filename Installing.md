@@ -6,7 +6,7 @@
 
 Check the Release link the rSVS repository Code tab for the most recent version.
 
-Add rSVS-Release-small.png here!
+[[rSVS-Release-small.png]]
 
 From the Release Page you can download the appropriate .zip file used for installation.
 
