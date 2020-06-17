@@ -4,7 +4,7 @@
   * [SVS Files](SVS-Files)
   * [Create Data](Create-Data)
 * [Using rSVS](Using-rSVS)
-  * [Reading Data](Reading-Data)
+  * [Reading Data](https://github.com/Rayonier/rSVS/wiki/Using-rSVS#reading-data)
   * [Translate Species](Translating-Species)
   * Capture Images
   * [Mark/Treat](Marking-and-Treatment)
