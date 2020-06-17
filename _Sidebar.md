@@ -5,9 +5,9 @@
   * [Create Data](Create-Data)
 * [Using rSVS](Using-rSVS)
   * [Reading Data](https://github.com/Rayonier/rSVS/wiki/Using-rSVS#reading-data)
-  * [Translate Species](Translating-Species)
-  * Capture Images
-  * [Mark/Treat](Marking-and-Treatment)
+  * [Translate Species](https://github.com/Rayonier/rSVS/wiki/Using-rSVS#translating-species)
+  * [Capture Images](https://github.com/Rayonier/rSVS/wiki/Using-rSVS#capture-images)
+  * [Mark/Treat](https://github.com/Rayonier/rSVS/wiki/Using-rSVS#Marking-and-Treat)
 * [Details](Implementation)
   * [Data Formats](Data-Formats)
   * [R functions](R-functions)
