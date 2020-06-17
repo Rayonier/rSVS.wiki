@@ -9,8 +9,15 @@ New landing page for examples and use case of package.
 
 #### Loading example data provided in package (demo/example1.r)
 
+##### SouthernPine.csv
 
-#### Loading inventory information (demo/example2.r)
+##### SouthernPine2.csv
+
+##### SouthernPine3.csv
+
+#### Loading other inventory information (demo/example2.r)
+
+##### Postex_016.csv
 
 ### Translating Species
 
