@@ -3,3 +3,11 @@
 ## Using rSVS
 
 New landing page for examples and use case of package.
+
+### Reading Data
+
+### Translating Species
+
+### Capture Images
+
+### Mark/Treat
