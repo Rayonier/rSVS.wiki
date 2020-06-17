@@ -4,11 +4,11 @@ Design Ideas for rSVS
 * should SVS be opened by python or R?
   * Opened by R for package demo files
   * Opened by Python if processing/formatting is required
-* support the BMP conversion to web page?
+* support the BMP conversion to web page? Future
 
 ### Interface
 
-SVS( Data, Output=SVS, Row=TRUE, Randomness=0.5, ... )
+SVS( Data, output='svs', random=TRUE, randomness=NULL, clumpiness=NULL, clumpratio=NULL )
 
 * Date: data frame with:
 * Output: SVS|html|csv|BMP|PNG
