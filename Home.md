@@ -17,4 +17,4 @@ The **SVS()** function can create stand visualizations from a data frame that in
 * If CrownWidth is missing it is imputed using CrownWidth = 
 * Default Species codes are FIA #, but an internal variable can be used to set default species codes to NRCS.
 
-See the other Wiki pages for examples and workflows for creating visualizations.
+See the other Wiki pages for examples, workflows for creating visualizations, and how to use different imputation values.
