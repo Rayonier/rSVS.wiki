@@ -6,6 +6,11 @@ New landing page for examples and use case of package.
 
 ### Reading Data
 
+#### Loading example data provided in package (demo/example1.r)
+
+
+#### Loading inventory information (demo/example2.r)
+
 ### Translating Species
 
 ### Capture Images
