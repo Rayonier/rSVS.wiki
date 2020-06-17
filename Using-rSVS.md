@@ -75,5 +75,21 @@ The TreesFIA data frame can be converted back to NRCS names using the FIA2NRCS()
 
 ### Capture Images
 
+SVS visualizations can be capture for including in presentations a number of ways:
+* Ctrl-PrtScr
+* Alt-Ctrl-PrtScr
+* Image Capture Software (Windows Snipping Tool, ...)
+* SVS Capture Image
+* 
+
 ### Mark and Treat
 
+The Mark and Treat capabilities of SVS allow you to simulate different thinning alternatives for visualizations.  They are currently "one way", which means you can apply treatments but they only are stored in the created .svs file.  A future enhancement of the rSVS package will extract the mark codes from .svs files and bring that data back into R so that treatments can be evaluated and incorporated into growth model estimates.
+
+Examples of the Mark and Treat interface are show below.
+
+[[images/SVS-Douglas-fir.png]]
+
+[[images/SVS-Douglas-fir-Mark-Treat.png]]
+
+[[images/SVS-Douglas-fir-Thinned.png]]
