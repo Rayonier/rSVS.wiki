@@ -4,7 +4,18 @@ A number of example files are provided to demonstrate the visualization capabili
 
 ## SVS_Example() files:
 
-See the [SVS Files](SVS-Files) page to see examples and how to display them.
+See the [SVS Files](SVS-Files) page to see examples and how to display them or jump to specific examples below:
+
+* [Bottomland Hardwood](https://github.com/Rayonier/rSVS/wiki/SVS-Files#bottomlandhardwood)
+* [Douglas-fir](https://github.com/Rayonier/rSVS/wiki/SVS-Files#douglas-fir)
+* [Lodgepole Pine](https://github.com/Rayonier/rSVS/wiki/SVS-Files#lodgepolepine)
+* [Mixed Conifer](https://github.com/Rayonier/rSVS/wiki/SVS-Files#mixedconifer)
+* [Montane Oak/Hickory](https://github.com/Rayonier/rSVS/wiki/SVS-Files#montaneoak-hickory)
+* [Silver fir/Hemlock](https://github.com/Rayonier/rSVS/wiki/SVS-Files#silverfir-hemlock)
+* [Redwood](https://github.com/Rayonier/rSVS/wiki/SVS-Files#redwood)
+* [Southern pine](https://github.com/Rayonier/rSVS/wiki/SVS-Files#southernpine)
+* [Spruce/fir](https://github.com/Rayonier/rSVS/wiki/SVS-Files#spruce-fir)
+
 
 ## Loading .csv files:
 
