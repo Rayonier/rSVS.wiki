@@ -75,4 +75,5 @@ The TreesFIA data frame can be converted back to NRCS names using the FIA2NRCS()
 
 ### Capture Images
 
-### Mark/Treat
+### Mark and Treat
+
