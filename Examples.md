@@ -14,6 +14,8 @@ Also included are a number of files containing treelist data in several formats 
 * SouthernPine2.csv
 * SouthernPine3.csv
 
+See [Reading Data](Reading-Data) for examples on reading these files and creating visualizations.
+
 ## Creating Data with SVS_ExampleData():
 
 In addition the package includes a treelist generator in the **SVS_ExampleData()** function.  See the [Create Data](Create-Data) page for examples of using SVS_ExampleData() to create data to visualize.
