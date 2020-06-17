@@ -2,7 +2,7 @@
 
 ## Installing and Building the rSVS Package
 
-You can use the rSVS package by downloading and installing the package one of two ways.  Both require at a minimum a copy of R that is at least version 3.5.2.  rSVS is currently developed under R 4.0.  RStudio is recommended but not required, but all examples in this Wiki are using the RStudio environment.
+You can use the rSVS package by downloading and installing the package one of two ways.  Both require at a minimum a copy of R that is at least version 3.5.2.  rSVS is currently being developed and tested with R 4.0.  RStudio is recommended but not required, but all examples in this Wiki are using the RStudio environment.
 
 ## Installing From Binary Distribution
 
