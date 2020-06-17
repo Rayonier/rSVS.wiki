@@ -7,7 +7,7 @@ New landing page for examples and use case of package.
 
 ### Reading Data
 
-#### Loading example data provided in package (demo/example1.r)
+#### Loading example data provided in package (demo/rSVS-example1.r)
 
 ##### SouthernPine.csv
 
@@ -15,7 +15,7 @@ New landing page for examples and use case of package.
 
 ##### SouthernPine3.csv
 
-#### Loading other inventory information (demo/example2.r)
+#### Loading other inventory information (demo/rSVS-example2.r)
 
 ##### Postex_016.csv
 
