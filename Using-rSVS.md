@@ -1,4 +1,5 @@
 [Home](Home) ; [Install](Installing) ; [Examples](Examples) ; Using rSVS ; [Details](Implementation)
+Using rSVS: [Reading Data](https://github.com/Rayonier/rSVS/wiki/Using-rSVS/#reading-data) ; [Translating Species]() ; 
 
 ## Using rSVS
 
@@ -76,11 +77,15 @@ The TreesFIA data frame can be converted back to NRCS names using the FIA2NRCS()
 ### Capture Images
 
 SVS visualizations can be capture for including in presentations a number of ways:
-* Ctrl-PrtScr
-* Alt-Ctrl-PrtScr
-* Image Capture Software (Windows Snipping Tool, ...)
-* SVS Capture Image
-* 
+* Ctrl-PrtScr/PrtSc - capture whole screen to clipboard
+* Alt-Ctrl-PrtScr - capture window to clipboard
+* Image Capture Software (Windows Snipping Tool, Greenshot, Snagit, etc.)
+* SVS - Edit/Copy screen image to clipboard Ctrl-C - captures current visualization size
+* SVS - File/Save image as... - to clipboard or file, can specify size and file type
+
+The advantage of using the SVS - File/Save image as.. approach is you can capture images at a consistent size between uses of the sofware and across computers.  This allows for combining images into animations.
+
+The rSVS package will also be enhanced to support additional output formats (bitmap|csv|svs(default)|web) instead of just running the SVS program.  Previous visualization tools had the capability to run SVS to capture bitmap copies of the images.  One of the uses of that process was to create web page output that would automatically generate the pictures at two resolutions (web friendly and high resolution) and assemble all the data in a single web page showing health and growth impacts.  This allowed for rapid review of visualizations with live update to distant partners during collaboration.  These capabilities will be turned back on as this package is enhanced.
 
 ### Mark and Treat
 
