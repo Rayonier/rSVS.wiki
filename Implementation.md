@@ -41,6 +41,3 @@ The package understands a number of data formats and can create visualizations f
 
 NOTE: SVS is a Windows only program, limiting this package to only work on Windows computers.
 
-## Future Plans
-* If the reticulate package is NOT installed locally, the R package will continue to use .csv files to communicate between the R and Python components of the system
-* If the reticulate package installed on local computer R functions will use that for work by running class interface of StandViz.py program
