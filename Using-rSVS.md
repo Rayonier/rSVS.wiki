@@ -10,6 +10,7 @@ New landing page for examples and use case of package.
 #### Loading example data provided in package (demo/rSVS-example1.r)
 
 ##### SouthernPine.csv
+sp <- system.file( "extdata", "SouthernPine.csv", package="rSVS" )  # get filename
 
 ##### SouthernPine2.csv
 
