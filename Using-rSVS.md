@@ -2,8 +2,7 @@
 Using rSVS: [Reading Data](https://github.com/Rayonier/rSVS/wiki/Using-rSVS/#reading-data) ; [Translating Species](https://github.com/Rayonier/rSVS/wiki/Using-rSVS/#translating-species) ; [Capture Images](https://github.com/Rayonier/rSVS/wiki/Using-rSVS/#capture-images) ; [Mark and Treat](https://github.com/Rayonier/rSVS/wiki/Using-rSVS/#mark-and-treat)
 
 ## Using rSVS
-
-New landing page for examples and use case of package.
+This page includes some details on using the rSVS to create visualizations from several example files provided in the package.
 
 ### Reading Data
 
