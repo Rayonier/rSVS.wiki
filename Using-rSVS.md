@@ -22,7 +22,7 @@ sp <- system.file( "extdata", "SouthernPine.csv", package="rSVS" )  # get filena
 
 ### Translating Species
 
-Species codes in loaded datasets can easily be translated between FIA # and NRCS names using the FIA2NRCS() and NRCS2FIA() functions.  NOTE: The FIA2NRCS() and NRCS2FIA() functions currently only support conversion of StandViz data objects.
+Species codes in loaded datasets can easily be translated between FIA # and NRCS names using the Translate_FIA2NRCS() and Translate_NRCS2FIA() functions.  NOTE: The Translate_FIA2NRCS() and Translate_NRCS2FIA() functions currently only support conversion of StandViz data objects.
 
 The following example shows loading a dataset and then converting the NRCS species codes in the StandViz data frame the orginal NRCS species codes to FIA numbers:
 
@@ -43,7 +43,7 @@ The following example shows loading a dataset and then converting the NRCS speci
 4 137.71  24.78
 5  28.52 170.53
 6 162.97  70.49
-> TreesFIA <- NRCS2FIA( Trees )    # convert using NRCS2FIA and save as TreesFIA
+> TreesFIA <- Translate_NRCS2FIA( Trees )    # convert using NRCS2FIA and save as TreesFIA
 > head(TreesFIA)
          Stand Year.Age Species TreeNo Live.Dead TreeStat CrwnClass DBH Height Cradius Cratio TPA
 1 SouthernPine     2000     131    100         0        1         1  12     60     7.5   0.45   1
@@ -64,7 +64,7 @@ The following example shows loading a dataset and then converting the NRCS speci
 The TreesFIA data frame can be converted back to NRCS names using the FIA2NRCS() function:
 
 ```R
-> TreesNRCS <- FIA2NRCS(TreesFIA)
+> TreesNRCS <- Translate_FIA2NRCS(TreesFIA)
 > head(TreesNRCS)
          Stand Year.Age Species TreeNo Live.Dead TreeStat CrwnClass DBH Height Cradius Cratio TPA
 1 SouthernPine     2000    PITA    100         0        1         1  12     60     7.5   0.45   1
