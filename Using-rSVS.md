@@ -8,13 +8,21 @@ This page includes some details on using the rSVS to create visualizations from 
 
 #### Loading example data provided in package (demo/rSVS-example1.r)
 
+The following can be run individually by following the examples below or using the `demo(example1.r,package="rSVS")` function.
+
 ##### SouthernPine.csv
 ```
 sp <- system.file( "extdata", "SouthernPine.csv", package="rSVS" )  # get filename
 ```
 ##### SouthernPine2.csv
+```
+sp2 <- system.file( "extdata", "SouthernPine2.csv", package="rSVS" )   # get filename
+```
 
 ##### SouthernPine3.csv
+```
+sp3 <- system.file( "extdata", "SouthernPine3.csv", package="rSVS" )   # get filename
+```
 
 #### Loading other inventory information (demo/rSVS-example2.r)
 
