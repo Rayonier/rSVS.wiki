@@ -4,7 +4,7 @@
 
 The rSVS package and SVS() function supports multiple data format types, including:
 
-* FMD data frame - a data frame with at least TreeKey, Species, MeasDate, Status, DBH, Height, CrownRatio, and TPA
+* FMD data frame - a data frame with at least PlotKey, TreeKey, Species, MeasDate, Status, DBH, Height, CrownRatio, and TPA
 * LMS Object - a list with stand, measurement, and treelist slots
 * StandObject - a list with header, treelist, and management slots
 * SVScsv - a data frame or .csv file containing: Species, PlantID, PlntClass, CrwnClass, TreeStat, DBH, Height, LAng, FAng, EndDia, CRad1, CRat1, CRad2, CRat2, CRad3, CRat3, CRad4, CRat4, TPA, MarkCode, X, Y, Z
@@ -14,9 +14,9 @@ The rSVS package and SVS() function supports multiple data format types, includi
 
 ### FMD data frame details:
 
-A FMD data frame contains PlotName in column 3, TreeNo, Species, MeasDate, MeasAge in columns 9-11, and Status, Condition, Damage in columns 14-16, and DBH, Height, CrownRatio in columns 18-21.
+A FMD data frame is designed to include plot re-measurement data.  It must include the following columns in the data frame: PlotName, TreeNo, Species, MeasDate, MeasAge, Status, Condition, Damage, and DBH, Height, CrownRatio, and TPA.  Visualizations are created for each combination of PlotKey and MeasDate.
 ```R
-head(fbt,n=3)[,c(3,9:11,14:16,18:21)]
+head(fbt,n=3)
        PlotKey               TreeKey Species MeasDate Status Condition Damage  DBH Height CrownRatio TPA
 1 BLACKR000007 BLACKR000007010000001     202     1953   Live        NA     NA 8.19     NA         NA   1
 2 BLACKR000007 BLACKR000007010000001     202     1954   Live        NA     NA 8.39     NA         NA   1
