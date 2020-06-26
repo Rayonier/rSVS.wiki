@@ -6,9 +6,9 @@ This page includes some details on using the rSVS to create visualizations from 
 
 ### Reading Data
 
-#### Loading example data provided in package (demo/rSVS-example1.r)
+#### Loading example data provided in package (demo/loadcsv.R)
 
-The following can be run individually by following the examples below or using the `demo(example1.r,package="rSVS")` function.
+The following can be run individually by following the examples below or using the `demo(loadcsv,package="rSVS")` function.
 
 ##### SouthernPine.csv
 ```
@@ -24,13 +24,13 @@ sp2 <- system.file( "extdata", "SouthernPine2.csv", package="rSVS" )   # get fil
 sp3 <- system.file( "extdata", "SouthernPine3.csv", package="rSVS" )   # get filename
 ```
 
-#### Loading other inventory information (demo/rSVS-example2.r)
+#### Loading other inventory information (demo/loadother.R)
 
 ##### Postex_016.csv
 
-### Translating Species
+### Translating Species (demo/translatespecies.R)
 
-Species codes in loaded datasets can easily be translated between FIA # and NRCS names using the Translate_FIA2NRCS() and Translate_NRCS2FIA() functions.  NOTE: The Translate_FIA2NRCS() and Translate_NRCS2FIA() functions currently only support conversion of StandViz data objects.
+Species codes in loaded datasets can easily be translated between FIA # and NRCS names using the Translate_FIA2NRCS() and Translate_NRCS2FIA() functions.  NOTE: The Translate_FIA2NRCS() and Translate_NRCS2FIA() functions currently only support conversion of StandViz data objects.  The examples shown below are contained in the demo/translatespecies.R file which can be opened in R or run using `demo(translatespecies, package="rSVS")`.
 
 The following example shows loading a dataset and then converting the NRCS species codes in the StandViz data frame the orginal NRCS species codes to FIA numbers:
 
