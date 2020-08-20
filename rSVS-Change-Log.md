@@ -11,8 +11,37 @@
   * 2020-06-18 - Fix visualization of SVS_ExampleData() created treelist.csv
   * 2020-06-16 - Update README.md, update StandViz.py to correctly support additional file formats
   * 2020-06-12 - Add support for cut.trees in StandObject data type, and add comments to explain portions of code
-  * 2020-06-03 -
-  * 2020-05-29 -
+  * 2020-06-03:
+    * rSVS.R:
+      * fix LMSObject2CSV() to include year, 
+      * fix SVS() documentation, add pass through of coordinate generation options to StandViz.py script, 
+      * streamline data format processing
+    * StandViz.py:
+      * Update version to 1.0.5
+      - Rework command line options to streamline interface
+      - Implement output type selection (instead of only svs).  For support of future development and testing
+      - Implement coordinate generation options
+      - Improve data format detection and handling
+      - Fix Postex processing to no be hard coded to one example.  Now generalized to any input filename.
+      - Remove dead code
+      - Fix FMDObject support on crown ratio and with processing
+      - Add LMSObject processing
+      - Fix log message on filename in Audit_rSVS_Species_File()
+      - Fix log message on filename in Compare_TreeForm_To_rSVS_Species()
+      - Update Determine_CSV_Format() to recognize LMSObject
+      - Update Create_FIA_TreeForm_File() to include docstring and remove dead code
+      - Reorganize ForestData, StandData, PlotData, TreeData, MeasurementData classes and comments
+      * Finish converting script to Python 3.x
+  * 2020-05-29:
+    * DESCRIPTION - Increment version to 1.0.1
+    * rSVS.R:
+      - Clean up typos in documentation
+      - Add debug=FALSE option to SVS() function
+      - Update SVS() to pass verbose and debug options to python/StandViz.py
+      - Change tr2$PlantClass and tr2$CrownClass to 0 from 1 in TBL2SVS datatype in SVS_ExampleData()
+    * StandViz.py:
+      - minor format changes to code for readbility
+      - Remove dead TIR file format and processing code
   * 2020-04-02 - Fix documentation typos, fix error in SilverFir demo stand
 * Release 1.0 - 2020-03-19
   * 2020-03-19 - Minor updates toward public release of package
