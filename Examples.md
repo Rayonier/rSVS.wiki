@@ -1,4 +1,4 @@
-[Home](Home) ; [Install](Installing) ; Examples: ( [SVS Files](SVS-Files) , [Create Data](Create-Data) ) ; [Using rSVS](Using-rSVS) ; [Details](Implementation)
+[Home](Home) ; [Change log](https://github.com/Rayonier/rSVS/wiki/rSVS-Change-Log) ; [Install](Installing) ; Examples: ( [SVS Files](SVS-Files) , [Create Data](Create-Data) ) ; [Using rSVS](Using-rSVS) ; [Details](Implementation)
 
 A number of example files are provided to demonstrate the visualization capabilities of the Stand Visualization Systemd and the rSVS package.
 
