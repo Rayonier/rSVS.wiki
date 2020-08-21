@@ -2,6 +2,10 @@
 
 ## rSVS Change Log
 
+* Pending Release 1.0.5 
+  * plc/organon stand objects broken when running from outside of development environment
+  * some computers may have stub for Python in Microsoft Store when trying to detect currently installed python
+
 * Release 1.0.4 - 2020-06-29
   * 2020-06-29 - Update rSVS_Species.xlsx to include Eucalyptus Spp (510, EUCAL), Eucalyptus grandis (513, EUGR12), and Eucalyptus urophylla x grandis (515, EUUURGR), fix svsdata()
   * 2020-06-26 - Fix FMDObject handling, Re-organize demos to allow running with demo() function
