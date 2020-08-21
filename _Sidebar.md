@@ -1,4 +1,5 @@
 * [Home](Home)
+* [Change log](https://github.com/Rayonier/rSVS/wiki/rSVS-Change-Log)
 * [Install](Installing)
 * [Examples](Examples)
   * [SVS Files](SVS-Files)
