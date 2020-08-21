@@ -1,4 +1,4 @@
-[Home](Home) ; Install ; [Examples](Examples) ; [Using rSVS](https://github.com/Rayonier/rSVS/wiki/Using-rSVS) ; [Details](https://github.com/Rayonier/rSVS/wiki/Implementation)
+[Home](Home) ; [Change log](https://github.com/Rayonier/rSVS/wiki/rSVS-Change-Log) ; Install ; [Examples](Examples) ; [Using rSVS](https://github.com/Rayonier/rSVS/wiki/Using-rSVS) ; [Details](https://github.com/Rayonier/rSVS/wiki/Implementation)
 
 ## Installing and Building the rSVS Package
 
