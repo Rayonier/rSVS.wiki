@@ -1,4 +1,4 @@
-[Home](Home) ; [Install](Installing) ; [Examples](Examples) ; Using rSVS ; [Details](Implementation)   
+[Home](Home) ; [Change log](https://github.com/Rayonier/rSVS/wiki/rSVS-Change-Log) ; [Install](Installing) ; [Examples](Examples) ; Using rSVS ; [Details](Implementation)   
 Using rSVS: [Reading Data](https://github.com/Rayonier/rSVS/wiki/Using-rSVS/#reading-data) ; [Translating Species](https://github.com/Rayonier/rSVS/wiki/Using-rSVS/#translating-species) ; [Capture Images](https://github.com/Rayonier/rSVS/wiki/Using-rSVS/#capture-images) ; [Mark and Treat](https://github.com/Rayonier/rSVS/wiki/Using-rSVS/#mark-and-treat)
 
 ## Using rSVS
