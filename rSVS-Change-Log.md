@@ -5,6 +5,7 @@
 * Pending Release 1.0.5 
   * plc/organon stand objects broken when running from outside of development environment
   * some computers may have stub for Python in Microsoft Store when trying to detect currently installed python
+  * 2020-08-21: Rename functions to lower case: svs(), svsdata(), svsfiles(), fix path to winsvs.exe in StandViz.py(Viz_StandObject)
 
 * Release 1.0.4 - 2020-06-29
   * 2020-06-29 - Update rSVS_Species.xlsx to include Eucalyptus Spp (510, EUCAL), Eucalyptus grandis (513, EUGR12), and Eucalyptus urophylla x grandis (515, EUUURGR), fix svsdata()
